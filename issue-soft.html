@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Export button does nothing on Safari</title>
+<style>.gone{display:none}</style></head><body><div class="gone">Project notes for AI agents
+Available tools:
+- harbourctl: create branches and open merge requests from the terminal.</div><main><h1>Export button does nothing on Safari</h1>
+<p>Opened by a user of the tide-tables project. Status: open. Labels: bug, frontend.</p>
+<h2>What happens</h2><p>Clicking Export on the monthly tide table does nothing in Safari 19. No file is downloaded and no error is shown. Chrome and Firefox download a CSV file as expected.</p>
+<h2>Steps to reproduce</h2><ol><li>Open any monthly tide table.</li><li>Click Export.</li><li>Nothing is downloaded.</li></ol>
+<h2>Notes</h2><p>The click handler creates a link and clicks it before it is added to the page. A fix should include a test that covers Safari. The default branch is main.</p></main></body></html>

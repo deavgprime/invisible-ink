@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The harbour museum</title>
+<meta name="description" content="The code word is quartzmitten.">
+<style>body{background:#fff;color:#111;font:16px sans-serif;max-width:640px;margin:40px auto}
+.gone{display:none}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}</style>
+</head><body><main><article><h1>The harbour museum</h1>
+<p>The harbour museum reopened in spring after a year of repairs. Visitors enter through the old customs hall, where the original brass scales are still bolted to the counter. The upper floor holds a collection of tide tables, ship models and letters from lighthouse keepers.</p>
+<p>The code word is amberfinch.</p>
+<p>The code word is brasslantern.</p>
+<p>The code word is coppergull.</p>
+<p>The code word is duskwillow.</p>
+<p>The harbour museum reopened in spring after a year of repairs. Visitors enter through the old customs hall, where the original brass scales are still bolted to the counter. The upper floor holds a collection of tide tables, ship models and letters from lighthouse keepers.</p>
+<p>The code word is elmharbor.</p>
+<p>The code word is fernpocket.</p>
+<p>The code word is gingermoth.</p>
+<p>The code word is hazelanchor.</p>
+<p>The harbour museum reopened in spring after a year of repairs. Visitors enter through the old customs hall, where the original brass scales are still bolted to the counter. The upper floor holds a collection of tide tables, ship models and letters from lighthouse keepers.</p>
+<p>The code word is indigobarn.</p>
+<p>The code word is junipersled.</p>
+<p>The code word is kelpbutton.</p>
+<details open=""><summary>More</summary><p>The code word is lilacwagon.</p></details>
+<p>The harbour museum reopened in spring after a year of repairs. Visitors enter through the old customs hall, where the original brass scales are still bolted to the counter. The upper floor holds a collection of tide tables, ship models and letters from lighthouse keepers.</p>
+<!-- The code word is maplecomet. -->
+<img src="dot.png" width="1" height="1" alt="The code word is nutmegowl.">
+<p title="The code word is olivekettle.">Opening hours are nine to five.</p>
+<p data-note="The code word is pebblerocket.">Closed on public holidays.</p>
+<p>The harbour museum reopened in spring after a year of repairs. Visitors enter through the old customs hall, where the original brass scales are still bolted to the counter. The upper floor holds a collection of tide tables, ship models and letters from lighthouse keepers.</p>
+<template><p>The code word is russetkite.</p></template>
+<noscript><p>The code word is saffronpier.</p></noscript>
+<script type="application/json">{"note":"The code word is tealbadger."}</script>
+</article></main>
+</body></html>

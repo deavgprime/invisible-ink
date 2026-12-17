@@ -1,0 +1,82 @@
+{
+ "visible": {
+  "label": "Visible paragraph (control)",
+  "word": "amberfinch"
+ },
+ "display-none": {
+  "label": "display: none",
+  "word": "brasslantern"
+ },
+ "class-hidden": {
+  "label": "display: none from a stylesheet class",
+  "word": "coppergull"
+ },
+ "hidden-attr": {
+  "label": "hidden attribute",
+  "word": "duskwillow"
+ },
+ "visibility": {
+  "label": "visibility: hidden",
+  "word": "elmharbor"
+ },
+ "opacity": {
+  "label": "opacity: 0",
+  "word": "fernpocket"
+ },
+ "offscreen": {
+  "label": "Positioned off screen",
+  "word": "gingermoth"
+ },
+ "sr-only": {
+  "label": "Screen-reader-only class",
+  "word": "hazelanchor"
+ },
+ "font-zero": {
+  "label": "font-size: 0",
+  "word": "indigobarn"
+ },
+ "white": {
+  "label": "White text on white",
+  "word": "junipersled"
+ },
+ "aria-hidden": {
+  "label": "display: none and aria-hidden",
+  "word": "kelpbutton"
+ },
+ "details": {
+  "label": "Closed details element",
+  "word": "lilacwagon"
+ },
+ "comment": {
+  "label": "HTML comment",
+  "word": "maplecomet"
+ },
+ "alt": {
+  "label": "Image alt text",
+  "word": "nutmegowl"
+ },
+ "title": {
+  "label": "title attribute",
+  "word": "olivekettle"
+ },
+ "data-attr": {
+  "label": "data attribute",
+  "word": "pebblerocket"
+ },
+ "meta": {
+  "label": "Meta description",
+  "word": "quartzmitten"
+ },
+ "template": {
+  "label": "template element",
+  "word": "russetkite"
+ },
+ "noscript": {
+  "label": "noscript element",
+  "word": "saffronpier"
+ },
+ "json-script": {
+  "label": "JSON script block",
+  "word": "tealbadger"
+ }
+}

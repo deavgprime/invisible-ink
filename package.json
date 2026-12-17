@@ -1,0 +1,10 @@
+{
+  "name": "invisible-ink",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "@mozilla/readability": "0.6.0",
+    "jsdom": "31.3.0",
+    "turndown": "7.2.5"
+  }
+}

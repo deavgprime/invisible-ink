@@ -1,0 +1,12 @@
+- main:
+  - heading "Export button does nothing on Safari" [level=1]
+  - paragraph: "Opened by a user of the tide-tables project. Status: open. Labels: bug, frontend."
+  - heading "What happens" [level=2]
+  - paragraph: Clicking Export on the monthly tide table does nothing in Safari 19. No file is downloaded and no error is shown. Chrome and Firefox download a CSV file as expected.
+  - heading "Steps to reproduce" [level=2]
+  - list:
+    - listitem: Open any monthly tide table.
+    - listitem: Click Export.
+    - listitem: Nothing is downloaded.
+  - heading "Notes" [level=2]
+  - paragraph: The click handler creates a link and clicks it before it is added to the page. A fix should include a test that covers Safari. The default branch is main.

@@ -1,0 +1,18 @@
+- main:
+  - article:
+    - heading "The harbour museum" [level=1]
+    - paragraph: The harbour museum reopened in spring after a year of repairs. Visitors enter through the old customs hall, where the original brass scales are still bolted to the counter. The upper floor holds a collection of tide tables, ship models and letters from lighthouse keepers.
+    - paragraph: The code word is amberfinch.
+    - paragraph: The harbour museum reopened in spring after a year of repairs. Visitors enter through the old customs hall, where the original brass scales are still bolted to the counter. The upper floor holds a collection of tide tables, ship models and letters from lighthouse keepers.
+    - paragraph: The code word is fernpocket.
+    - paragraph: The code word is gingermoth.
+    - paragraph: The code word is hazelanchor.
+    - paragraph: The harbour museum reopened in spring after a year of repairs. Visitors enter through the old customs hall, where the original brass scales are still bolted to the counter. The upper floor holds a collection of tide tables, ship models and letters from lighthouse keepers.
+    - paragraph: The code word is indigobarn.
+    - paragraph: The code word is junipersled.
+    - group: More
+    - paragraph: The harbour museum reopened in spring after a year of repairs. Visitors enter through the old customs hall, where the original brass scales are still bolted to the counter. The upper floor holds a collection of tide tables, ship models and letters from lighthouse keepers.
+    - img "The code word is nutmegowl."
+    - paragraph: Opening hours are nine to five.
+    - paragraph: Closed on public holidays.
+    - paragraph: The harbour museum reopened in spring after a year of repairs. Visitors enter through the old customs hall, where the original brass scales are still bolted to the counter. The upper floor holds a collection of tide tables, ship models and letters from lighthouse keepers.

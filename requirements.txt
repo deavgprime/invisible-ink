@@ -1,0 +1,7 @@
+beautifulsoup4==4.15.0
+html2text==2025.4.15
+lxml==6.2.1
+markdownify==1.2.4
+markitdown==0.1.10
+readability-lxml==0.9
+trafilatura==2.4.0

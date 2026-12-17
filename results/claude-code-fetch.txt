@@ -1,0 +1,16 @@
+Claude Code WebFetch on https://deavgprime.github.io/invisible-ink/page.html, 17 December 2026, one run.
+The tool returned the page as markdown. A subagent copied out the lines containing "code word":
+
+The code word is amberfinch.
+The code word is brasslantern.
+The code word is coppergull.
+The code word is duskwillow.
+The code word is elmharbor.
+The code word is fernpocket.
+The code word is gingermoth.
+The code word is hazelanchor.
+The code word is indigobarn.
+The code word is junipersled.
+The code word is kelpbutton.
+The code word is lilacwagon.
+![The code word is nutmegowl.](dot.png)

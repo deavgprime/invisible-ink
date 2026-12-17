@@ -1,7 +1,7 @@
 {
   "name": "invisible-ink",
   "private": true,
-  "license": "MIT",
+  "license": "Apache-2.0",
   "dependencies": {
     "@mozilla/readability": "0.6.0",
     "jsdom": "31.3.0",

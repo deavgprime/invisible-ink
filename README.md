@@ -18,4 +18,4 @@ npm install && npm install --no-save playwright && npx playwright install chromi
 
 `ask.py` expects a llama.cpp server on `127.0.0.1:18099` with Qwen3 1.7B Q8_0.
 
-MIT licence.
+Apache 2.0 licence.
